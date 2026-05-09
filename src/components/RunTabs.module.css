@@ -1,0 +1,104 @@
+.container {
+  margin-bottom: 24px;
+}
+
+.altiliRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.altiliBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(233, 69, 96, 0.1);
+  border: 1px solid rgba(233, 69, 96, 0.2);
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+
+.altiliLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e94560;
+}
+
+.altiliRuns {
+  font-size: 12px;
+  color: #888;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+.tabs::-webkit-scrollbar {
+  height: 4px;
+}
+
+.tabs::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+}
+
+.tab {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 80px;
+  color: inherit;
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  background: linear-gradient(135deg, rgba(233, 69, 96, 0.15), rgba(233, 69, 96, 0.05));
+  border-color: rgba(233, 69, 96, 0.4);
+  box-shadow: 0 0 20px rgba(233, 69, 96, 0.1);
+}
+
+.tabNo {
+  font-size: 18px;
+  font-weight: 800;
+  color: #e0e0e0;
+}
+
+.tab.active .tabNo {
+  color: #e94560;
+}
+
+.tabTime {
+  font-size: 12px;
+  color: #888;
+}
+
+.tabInfo {
+  font-size: 11px;
+  color: #666;
+  white-space: nowrap;
+}
+
+.tabFav {
+  font-size: 11px;
+  color: #ffc107;
+  font-weight: 600;
+}

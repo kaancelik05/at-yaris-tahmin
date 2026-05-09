@@ -1,0 +1,242 @@
+.container {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.runInfo {
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.runMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.runNo {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e94560;
+}
+
+.runTime {
+  font-size: 13px;
+  color: #888;
+}
+
+.runTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin-bottom: 10px;
+}
+
+.runDetails {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #aaa;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.horses {
+  padding: 8px;
+}
+
+.horseWrapper {
+  margin-bottom: 4px;
+}
+
+.horseRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.horseRow:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.horseRow.topRank {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.horseRow.expanded {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.horseLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.formaWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.forma {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.horseNo {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #fff;
+  background: #333;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.horseInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.horseName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e0e0e0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.horseDetails {
+  font-size: 12px;
+  color: #888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.horseRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.metricsBar {
+  display: flex;
+  gap: 8px;
+  padding: 4px 16px 8px;
+  flex-wrap: wrap;
+}
+
+.metricMini {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  min-width: 100px;
+}
+
+.metricLabel {
+  font-size: 10px;
+  color: #666;
+  width: 42px;
+  flex-shrink: 0;
+}
+
+.metricBarOuter {
+  flex: 1;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.metricBarInner {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.metricValue {
+  font-size: 10px;
+  font-weight: 700;
+  width: 22px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.bestTime {
+  color: #8b8bcd;
+  font-weight: 600;
+}
+
+.metricPrimary {
+  background: rgba(139, 139, 205, 0.06);
+  padding: 2px 6px;
+  border-radius: 6px;
+  min-width: 120px;
+}
+
+.metricPrimary .metricLabel {
+  color: #8b8bcd;
+  font-weight: 600;
+  width: 46px;
+}
+
+@media (max-width: 640px) {
+  .horseRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .horseRight {
+    align-self: flex-end;
+  }
+
+  .label {
+    display: none;
+  }
+
+  .metricsBar {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .metricMini {
+    min-width: unset;
+  }
+}

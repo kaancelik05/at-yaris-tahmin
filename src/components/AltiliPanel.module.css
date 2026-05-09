@@ -1,0 +1,194 @@
+.container {
+  margin-bottom: 32px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e0e0e0;
+  margin-bottom: 16px;
+}
+
+.panels {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.group {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.groupTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #e94560;
+  margin-bottom: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 14px;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: rgba(233, 69, 96, 0.2);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.cardNo {
+  font-size: 18px;
+  font-weight: 800;
+  color: #e94560;
+}
+
+.cardInfo {
+  font-size: 12px;
+  color: #888;
+  flex: 1;
+}
+
+.cardTime {
+  font-size: 12px;
+  color: #666;
+}
+
+.picks {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pick {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.pickRank {
+  font-weight: 800;
+  width: 20px;
+}
+
+.pickNo {
+  color: #666;
+  font-size: 12px;
+  width: 28px;
+}
+
+.pickName {
+  color: #ccc;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pickScore {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Surprise Horse Section */
+.surpriseSection {
+  margin-top: 4px;
+}
+
+.surpriseDivider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 193, 7, 0.3), transparent);
+  margin: 8px 0;
+}
+
+.surpriseHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.surpriseLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ffc107;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.surprisePick {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 4px 8px;
+  background: rgba(255, 193, 7, 0.06);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 193, 7, 0.12);
+  margin-bottom: 6px;
+}
+
+.surpriseNo {
+  color: #ffc107;
+  font-size: 12px;
+  font-weight: 600;
+  width: 28px;
+}
+
+.surpriseName {
+  color: #e0d4a0;
+  flex: 1;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.surpriseScore {
+  font-weight: 700;
+  font-size: 14px;
+  color: #ffc107;
+}
+
+.surpriseFactors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.factorTag {
+  font-size: 10px;
+  color: #b0a06a;
+  background: rgba(255, 193, 7, 0.08);
+  padding: 2px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.surpriseReason {
+  font-size: 11px;
+  color: #998f6a;
+  line-height: 1.4;
+  font-style: italic;
+}

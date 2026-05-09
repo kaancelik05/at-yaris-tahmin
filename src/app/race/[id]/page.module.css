@@ -1,0 +1,201 @@
+.page {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: rgba(10, 10, 26, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.backBtn {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #aaa;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.backBtn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e0e0e0;
+}
+
+.navTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #888;
+}
+
+.navActions {
+  display: flex;
+  gap: 8px;
+}
+
+.toggleBtn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #888;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.toggleBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.toggleBtn.active {
+  background: rgba(233, 69, 96, 0.1);
+  border-color: rgba(233, 69, 96, 0.3);
+  color: #e94560;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.errorContainer h2 {
+  font-size: 24px;
+  color: #f44336;
+}
+
+.errorContainer p {
+  color: #888;
+  max-width: 400px;
+}
+
+.retryBtn {
+  background: linear-gradient(135deg, #e94560, #c62a45);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.retryBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(233, 69, 96, 0.3);
+}
+
+.backBtnAlt {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #aaa;
+  font-size: 13px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.backBtnAlt:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Algorithm Tabs */
+.algoTabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.algoTab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.25s;
+  font-family: inherit;
+  color: #888;
+}
+
+.algoTab:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.algoTab.algoActive {
+  background: rgba(233, 69, 96, 0.08);
+  border-color: rgba(233, 69, 96, 0.3);
+  box-shadow: 0 0 20px rgba(233, 69, 96, 0.1);
+}
+
+.algoIcon {
+  font-size: 22px;
+}
+
+.algoLabel {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e0e0e0;
+}
+
+.algoTab.algoActive .algoLabel {
+  color: #e94560;
+}
+
+.algoDesc {
+  font-size: 11px;
+  color: #666;
+  margin-left: auto;
+}
+
+.algoTab.algoActive .algoDesc {
+  color: #c94560;
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 16px;
+  }
+
+  .nav {
+    padding: 12px 16px;
+  }
+
+  .algoTabs {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

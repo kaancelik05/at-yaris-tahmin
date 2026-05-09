@@ -1,0 +1,154 @@
+.container {
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  margin: 4px 8px 12px;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.infoItem {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.infoLabel {
+  font-size: 11px;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.infoValue {
+  font-size: 12px;
+  color: #ccc;
+  font-weight: 500;
+}
+
+.highlighted {
+  color: #00e676;
+  font-weight: 700;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #aaa;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sectionHint {
+  font-size: 11px;
+  color: #666;
+  font-weight: 400;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  margin-bottom: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.table th {
+  text-align: left;
+  padding: 6px 8px;
+  color: #666;
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 6px 8px;
+  color: #b0b0b0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  white-space: nowrap;
+}
+
+.winRow {
+  background: rgba(0, 230, 118, 0.05);
+}
+
+.top3Row {
+  background: rgba(255, 193, 7, 0.03);
+}
+
+.finish {
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.win {
+  background: rgba(0, 230, 118, 0.2);
+  color: #00e676;
+}
+
+.top3 {
+  background: rgba(255, 193, 7, 0.15);
+  color: #ffc107;
+}
+
+.matchHighlight {
+  color: #8b8bcd !important;
+  font-weight: 600;
+}
+
+.noData {
+  color: #555;
+  font-size: 13px;
+  text-align: center;
+  padding: 20px;
+}
+
+.statsSummary {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.statBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  min-width: 80px;
+}
+
+.statValue {
+  font-size: 18px;
+  font-weight: 800;
+  color: #e0e0e0;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: #888;
+  text-transform: uppercase;
+}
